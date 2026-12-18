@@ -1,3 +1,7 @@
+<!-- omega-reference-overview -->
+> **OmegaShell research reference:** Go implementation of SIWE. This repository preserves upstream documentation and is maintained for evaluation in [OmegaIota](https://github.com/OmegaShell/OmegaIota). It is not a standalone released Omega product. Existing upstream attribution and license terms apply.
+<!-- end omega-reference-overview -->
+
 # Sign-In with Ethereum
 
 This package provides a pure Go implementation of EIP-4361: Sign In With Ethereum.
